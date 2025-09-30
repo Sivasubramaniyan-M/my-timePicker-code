@@ -36,3 +36,7 @@
     transform: rotate(360deg);
   }
 }
+
+.custom-css{
+  padding-bottom: 10rem;
+}
